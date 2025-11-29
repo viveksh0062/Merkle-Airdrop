@@ -20,22 +20,36 @@ This repository demonstrates how to generate Merkle trees, deploy the airdrop co
 ✔️ Easily configurable token + Merkle root
 
 📁 Project Structure
+
 ├── script/
+
 │   ├── target/ (input.json, output.json)
+
 │   ├── DeployMerkleAirdrop.s.sol
+
 │   ├── GenerateInput.s.sol
+
 │   ├── Interact.s.sol
+
 │   └── MakeMerkle.s.sol
+
 │
 ├── src/
+
 │   ├── BagelToken.sol
+
 │   └── MerkleAirdrop.sol
+
 │
 ├── test/
+
 │   └── MerkleAirdrop.t.sol
+
 │
 ├── Makefile
+
 └── foundry.toml
+
 
 🛠️ Tech Stack & Dependencies
 Category	Tools
